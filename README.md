@@ -20,18 +20,6 @@
   </a>
 </p>
 
----
-
-## About Me
-
-Sou estudante de Ciência da Computação, com interesse em desenvolvimento Python, análise de dados, automação de processos e desenvolvimento Back-End.
-
-Meu foco é desenvolver soluções que transformem dados em informações relevantes, automatizem tarefas e resolvam problemas reais por meio da tecnologia.
-
-Atualmente, busco uma oportunidade de estágio em tecnologia para aplicar meus conhecimentos e evoluir profissionalmente.
-
----
-
 ## 🛠️ Languages and Tools
 
 <p align="left">
